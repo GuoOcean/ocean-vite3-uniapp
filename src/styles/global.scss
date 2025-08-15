@@ -1,0 +1,31 @@
+page {
+  background-color: #f9fafb;
+}
+
+// 方法1: [class$="-wrap"] 只在class属性整体以-wrap结尾时生效
+// 例如: class="user-wrap" ✓  但 class="user-wrap flex" ✗
+// [class$="-wrap"] {
+//   height: 100vh;
+// }
+
+// 推荐方法: 使用更灵活的选择器
+// 匹配任何包含以-wrap结尾的单词的类名
+// [class~="user-wrap"],
+// [class~="content-wrap"],
+// [class~="header-wrap"] {
+//   height: 100vh;
+// }
+
+// 或者使用通配符（你已经在用的方法）
+
+// 方法2: 使用属性选择器匹配包含-wrap的class
+[class*="-page-wrap"] {
+  position: relative;
+  overflow: hidden;
+  // height: 100vh;
+  min-height: calc(100vh - var(--window-top));
+  box-sizing: border-box;
+}
+uni-view {
+  box-shadow: none !important;
+}

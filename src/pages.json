@@ -1,0 +1,101 @@
+{
+	"pages": [
+		{
+			"path": "pages/index/index",
+			"type": "home",
+			"style": {
+				"navigationBarTitleText": "首页"
+			},
+			"name": "home",
+			"layout": "tabbar"
+		},
+		{
+			"path": "pages/information/index",
+			"type": "page",
+			"style": {
+				"navigationBarTitleText": "消息"
+			},
+			"name": "information",
+			"layout": "tabbar"
+		},
+		{
+			"path": "pages/login/index",
+			"type": "page",
+			"style": {
+				"navigationBarTitleText": "登录"
+			},
+			"name": "login",
+			"layout": "default"
+		},
+		{
+			"path": "pages/order/index",
+			"type": "page",
+			"style": {
+				"navigationBarTitleText": "订单"
+			},
+			"name": "order",
+			"layout": "tabbar"
+		},
+		{
+			"path": "pages/user/index",
+			"type": "page",
+			"style": {
+				"navigationBarTitleText": "我的"
+			},
+			"name": "user",
+			"layout": "tabbar"
+		}
+	],
+	"globalStyle": {
+		"navigationBarBackgroundColor": "@navBgColor",
+		"navigationBarTextStyle": "@navTxtStyle",
+		"navigationBarTitleText": "ocean-vite3-uniapp",
+		"backgroundColor": "@bgColor",
+		"backgroundTextStyle": "@bgTxtStyle",
+		"backgroundColorTop": "@bgColorTop",
+		"backgroundColorBottom": "@bgColorBottom",
+		"enablePullDownRefresh": false,
+		"onReachBottomDistance": 50,
+		"animationType": "pop-in",
+		"animationDuration": 300
+	},
+	"tabBar": {
+		"custom": true,
+		"customize": true,
+		"overlay": true,
+		"height": "0",
+		"color": "@tabColor",
+		"selectedColor": "@tabSelectedColor",
+		"backgroundColor": "@tabBgColor",
+		"borderStyle": "@tabBorderStyle",
+		"list": [
+			{
+				"pagePath": "pages/index/index"
+			},
+			{
+				"pagePath": "pages/order/index"
+			},
+			{
+				"pagePath": "pages/information/index"
+			},
+			{
+				"pagePath": "pages/user/index"
+			}
+		]
+	},
+	"subPackages": [
+		{
+			"root": "subPages/indexSubPages",
+			"pages": [
+				{
+					"path": "test/index",
+					"meta": {
+						"requiresAuth": true
+					},
+					"type": "page",
+					"name": "indexSubPages"
+				}
+			]
+		}
+	]
+}

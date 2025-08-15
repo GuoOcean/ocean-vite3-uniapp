@@ -1,0 +1,28 @@
+# Stylelint 忽略文件配置
+# 指定 Stylelint 不检查的文件和目录
+
+# ===== 构建和依赖目录 =====
+node_modules/
+dist/
+build/
+.nuxt/
+coverage/
+
+# ===== UniApp 相关 =====
+uni_modules/
+unpackage/
+
+# ===== 第三方样式 =====
+src/static/
+public/
+static/
+assets/
+*.min.css
+
+# ===== 非样式文件（这些文件 Stylelint 本来就不会检查） =====
+*.js
+*.jsx
+*.ts
+*.tsx
+*.json
+*.md

@@ -1,0 +1,44 @@
+# ESLint 忽略文件配置
+# 指定 ESLint 不检查的文件和目录
+
+# ===== 构建和依赖目录 =====
+node_modules/
+dist/
+build/
+.nuxt/
+coverage/
+
+# ===== UniApp 相关 =====
+uni_modules/
+unpackage/
+
+# ===== 样式文件 =====
+*.scss
+*.css
+*.less
+*.stylus
+*.styl
+src/styles/
+src/uni.scss
+
+# ===== TypeScript 声明文件 =====
+*.d.ts
+types/
+
+# ===== 配置文件 =====
+*.config.js
+*.config.ts
+*.config.mjs
+*.config.cjs
+
+# ===== 其他 =====
+public/
+static/
+assets/
+*.min.js
+*.bundle.js
+
+# ===== 测试文件（如果不需要检查） =====
+# __tests__/
+# *.test.js
+# *.spec.js
